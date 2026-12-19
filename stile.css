@@ -1,0 +1,40 @@
+/* Stile "anime notte" del gioco: blu notte, bordo dorato. */
+:root {
+  --notte: #0f1330; --pannello: #1a2050; --bordo: #e8b84a; --oro: #ffd45a;
+  --testo: #eef0ff; --tenue: #b8bde0; --verde: #4fbf6a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--notte); color: var(--testo);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+html[data-lang="it"] [lang="en"], html[data-lang="en"] [lang="it"] { display: none; }
+.hero { position: relative; max-width: 1100px; margin: 0 auto; }
+.cover { display: block; width: 100%; height: auto; }
+.lang { position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; }
+.lang button {
+  font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  background: rgba(15, 19, 48, .75); color: var(--testo); border: 1px solid var(--bordo);
+}
+.lang button.on { background: var(--bordo); color: var(--notte); font-weight: 700; }
+main { max-width: 1100px; margin: 0 auto; padding: 8px 16px 32px; }
+h1 { color: var(--oro); font-size: clamp(28px, 5vw, 44px); margin: 24px 0 8px; }
+.lead { font-size: 19px; max-width: 760px; }
+.status {
+  display: inline-block; background: var(--verde); color: #08210f; font-weight: 700;
+  padding: 6px 14px; border-radius: 10px;
+}
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 28px 0; }
+.cards article {
+  background: var(--pannello); border: 2px solid var(--bordo); border-radius: 14px; padding: 4px 18px 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .35);
+}
+.cards h2 { color: var(--oro); font-size: 20px; margin: 14px 0 4px; }
+.cards p { color: var(--tenue); margin: 0 0 8px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.shots img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #333a70; }
+.contact { margin-top: 28px; }
+a { color: var(--oro); }
+footer { text-align: center; color: var(--tenue); font-size: 14px; padding: 20px 16px 32px; }
+.legal { max-width: 760px; }
+.legal h2 { color: var(--oro); font-size: 21px; margin-top: 28px; }
