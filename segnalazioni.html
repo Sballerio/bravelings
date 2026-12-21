@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segnalazioni · Bravelings</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="stile.css">
+<style>
+  .list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; }
+  .list li {
+    background: var(--pannello); border: 1px solid #333a70; border-left: 4px solid var(--bordo);
+    border-radius: 10px; padding: 10px 14px;
+  }
+  .list strong { color: var(--testo); }
+  .list p { margin: 4px 0 0; color: var(--tenue); }
+  .tag {
+    display: inline-block; font-size: 13px; font-weight: 700; padding: 1px 9px; border-radius: 999px;
+    margin-right: 6px; vertical-align: 2px;
+  }
+  .fatto { background: var(--verde); color: #08210f; }
+  .sviluppo { background: var(--oro); color: #2a1d00; }
+  .programma { background: #7f8ad8; color: #0f1330; }
+  .valuto { background: #3a4180; color: var(--testo); }
+  .note { color: var(--tenue); font-size: 15px; }
+</style>
+</head>
+<body>
+<main class="legal">
+  <nav class="lang" style="position:static;justify-content:flex-end;margin-top:12px">
+    <button data-set="it">Italiano</button>
+    <button data-set="en">English</button>
+  </nav>
+
+  <section lang="it">
+    <h1>Segnalazioni dei tester</h1>
+    <p>Quello che ci avete scritto durante il test e a che punto è. Grazie a tutti!
+      Le segnalazioni sono riassunte e senza nomi. · aggiornato il 21 dicembre 2026</p>
+
+    <h2>In sviluppo o già fatte</h2>
+    <ul class="list">
+      <li><span class="tag fatto">Fatto</span><strong>"+16% cure": date o ricevute?</strong>
+        <p>Ora talenti e oggetti dicono "cure fatte", per distinguerle dalle "cure ricevute". Nella versione 0.5.</p></li>
+      <li><span class="tag fatto">Fatto</span><strong>Si cambia età prima di battere il boss, e l'esperienza si ferma senza avvisare</strong>
+        <p>Il "Primo giorno" si sblocca solo dopo aver battuto il boss dell'età. Quando l'esperienza è ferma lo
+          dicono il Nido, il riepilogo di fine partita e "Prepara la squadra". Nella versione 0.5.</p></li>
+      <li><span class="tag sviluppo">In sviluppo</span><strong>Il raggio delle abilità non si capisce</strong>
+        <p>Tenendo premuta un'abilità il tempo rallenta e si vede la sua area. Si prova prima su un paio di abilità.</p></li>
+      <li><span class="tag sviluppo">In sviluppo</span><strong>Le paure vanno a scatti e non hanno animazioni d'attacco</strong>
+        <p>Le animazioni sono la parte più lunga: le paure dell'Asilo le hanno già, le altre arrivano un po' alla volta.</p></li>
+      <li><span class="tag programma">In programma</span><strong>Le descrizioni delle abilità non si ricordano a memoria</strong>
+        <p>Si potranno leggere prima della partita, in "Prepara la squadra".</p></li>
+    </ul>
+
+    <h2>Le sto ancora valutando</h2>
+    <ul class="list">
+      <li><span class="tag valuto">Da valutare</span><strong>Non è chiaro quali abilità partono da sole e quali vanno mirate</strong>
+        <p>Idea: un mirino sull'icona di quelle da mirare e una riga nella scheda dell'abilità.</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Perché i nemici vanno sul curatore anche se non curo?</strong>
+        <p>La guaritrice cura da sola, e anche quelle cure attirano i nemici; il protettore li tiene solo se li colpisce
+          per primo. Va spiegato meglio nel gioco.</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Da 1 a 3 stelle per tappa, in base a come la finisci</strong>
+        <p>Ci piace; insieme ai livelli di difficoltà.</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Trofei con premi</strong></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Statistiche un po' diverse per ogni bimbo</strong>
+        <p>Oggi due bimbi dello stesso ruolo sono uguali. Chiamarne altri servirà anche per i percorsi e per i boss che
+          chiedono una certa squadra.</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Gli oggetti migliori da trovare, non da comprare</strong></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Almeno 6 posti per gli oggetti</strong>
+        <p>Prima va finito il bilanciamento.</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Si cresce troppo in fretta e si prendono troppe monete</strong>
+        <p>Ne terremo conto nel bilanciamento.</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Troppi pulsanti nella schermata iniziale</strong>
+        <p>Idea: un pulsante "Impostazioni" con audio, lingua e salvataggi.</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Alcune traduzioni sono vaghe</strong>
+        <p>Ci servono esempi: quali frasi?</p></li>
+      <li><span class="tag valuto">Da valutare</span><strong>Multiplayer</strong>
+        <p>Più avanti.</p></li>
+    </ul>
+
+    <p class="note">Hai qualcosa da dirci? Usa il pulsante "Dicci cosa ne pensi" nel menu del gioco.</p>
+  </section>
+
+  <section lang="en">
+    <h1>Tester reports</h1>
+    <p>What you told us during the test and where it stands. Thanks, everyone!
+      Reports are summarized and anonymous. · updated December 21, 2026</p>
+
+    <h2>In development or done</h2>
+    <ul class="list">
+      <li><span class="tag fatto">Done</span><strong>"+16% healing": done or received?</strong>
+        <p>Talents and items now say "healing done", to tell it apart from "healing received". In version 0.5.</p></li>
+      <li><span class="tag fatto">Done</span><strong>You can move up an age before beating the boss, and experience stops without warning</strong>
+        <p>The "First Day" unlocks only after beating that age's boss. When experience is on hold, the Nest, the
+          end-of-match summary and "Prepare the team" say so. In version 0.5.</p></li>
+      <li><span class="tag sviluppo">In development</span><strong>Ability ranges are unclear</strong>
+        <p>Holding an ability slows time down and shows its area. We'll try it on a couple of abilities first.</p></li>
+      <li><span class="tag sviluppo">In development</span><strong>Fears move jerkily and have no attack animations</strong>
+        <p>Animations take the longest: the Preschool fears already have them, the others are coming bit by bit.</p></li>
+      <li><span class="tag programma">Planned</span><strong>You can't remember every ability description</strong>
+        <p>You'll be able to read them before the match, in "Prepare the team".</p></li>
+    </ul>
+
+    <h2>Still under consideration</h2>
+    <ul class="list">
+      <li><span class="tag valuto">Considering</span><strong>It's unclear which abilities fire on their own and which need aiming</strong>
+        <p>Idea: a crosshair on the icon of the aimed ones and a line in the ability card.</p></li>
+      <li><span class="tag valuto">Considering</span><strong>Why do enemies go for the healer even when I don't heal?</strong>
+        <p>The healer heals on her own, and those heals draw enemies too; the protector keeps them only if he hits them
+          first. The game should explain it better.</p></li>
+      <li><span class="tag valuto">Considering</span><strong>1 to 3 stars per stage, based on how you finish it</strong>
+        <p>We like it, together with difficulty levels.</p></li>
+      <li><span class="tag valuto">Considering</span><strong>Achievements with rewards</strong></li>
+      <li><span class="tag valuto">Considering</span><strong>Slightly different stats for each kid</strong>
+        <p>Today two kids with the same role are identical. More kids will also matter for paths and for bosses that
+          call for a certain squad.</p></li>
+      <li><span class="tag valuto">Considering</span><strong>The best items should be found, not bought</strong></li>
+      <li><span class="tag valuto">Considering</span><strong>At least 6 item slots</strong>
+        <p>Balancing comes first.</p></li>
+      <li><span class="tag valuto">Considering</span><strong>Kids level up too fast and you get too many coins</strong>
+        <p>We'll factor it into balancing.</p></li>
+      <li><span class="tag valuto">Considering</span><strong>Too many buttons on the home screen</strong>
+        <p>Idea: a "Settings" button with audio, language and saves.</p></li>
+      <li><span class="tag valuto">Considering</span><strong>Some translations are vague</strong>
+        <p>We need examples: which sentences?</p></li>
+      <li><span class="tag valuto">Considering</span><strong>Multiplayer</strong>
+        <p>Later on.</p></li>
+    </ul>
+
+    <p class="note">Something to tell us? Use the "Tell us what you think" button in the game menu.</p>
+  </section>
+
+  <p><a href="index.html">← Bravelings</a></p>
+</main>
+<script src="lingua.js"></script>
+</body>
+</html>
